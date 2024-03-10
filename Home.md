@@ -1,7 +1,9 @@
 Welcome to the 7376212CB157 wiki!
 
 step 1 :Install the vs code
+
 step 2 :Install the Golang
+
 step 3:Install the Go Extension in vscode
 step 4:install postman
 step 5 :install Docker Desktop
